@@ -29,6 +29,9 @@ public class App {
                     System.out.println("opcion incorrecta");
                     break;
             }
+            System.out.println("\nPresiona ENTER para continuar");
+            input.nextLine();
+            System.out.println();
 
         } while (!salir);
        System.out.println("Hasta pronto!");
@@ -42,6 +45,7 @@ public class App {
         */
         System.out.print("Por favor, ingrese el numero real a evaluar: ");
         var real = input.nextDouble();
+        input.nextLine();
 
         if(real == 0) {
             System.out.println("El numero es cero.");
